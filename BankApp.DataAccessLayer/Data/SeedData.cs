@@ -21,7 +21,7 @@ namespace BankApp.DataAccessLayer.Data
             }
 
             // Admin
-            string adminEmail = "robert.johansson@admin.se";
+            string adminEmail = "demo@admin.se";
             string adminPassword = "Abc123#";
 
             if (await userManager.FindByEmailAsync(adminEmail) == null)
@@ -38,7 +38,7 @@ namespace BankApp.DataAccessLayer.Data
             }
 
             // Cashier
-            string cashierEmail = "robert.johansson@cashier.se";
+            string cashierEmail = "demo@cashier.se";
             string cashierPassword = "Abc123#";
 
             if (await userManager.FindByEmailAsync(cashierEmail) == null)
