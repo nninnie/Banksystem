@@ -23,8 +23,8 @@ Projektet är byggt som ett riktigt bankadministrationssystem med fokus på arki
 
 | Roll | E-post | Lösenord |
 |---|---|---|
-| Admin | robert.johansson@admin.se | Abc123# |
-| Cashier | robert.johansson@cashier.se | Abc123# |
+| Admin | demo@admin.se | Abc123# |
+| Cashier | demo@cashier.se | Abc123# |
 
 Rollerna och användarna skapas automatiskt (seed) vid uppstart om de inte redan finns.
 
