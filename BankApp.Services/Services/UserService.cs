@@ -13,8 +13,8 @@ namespace BankApp.Services.Services
         // The seeded accounts are protected
         private static readonly string[] ProtectedEmails =
         {
-            "robert.johansson@admin.se",
-            "robert.johansson@cashier.se"
+            "demo@admin.se",
+            "demo@cashier.se"
         };
 
         public UserService(UserManager<IdentityUser> userManager)
